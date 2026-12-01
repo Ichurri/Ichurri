@@ -29,7 +29,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=Ichurri&layout=compact&langs_count=6&bg_color=00000000&title_color=0EA5E9&text_color=8B949E&hide_border=true
+          options: username=Ichurri&layout=compact&langs_count=6&hide=jupyter%20notebook&bg_color=00000000&title_color=0EA5E9&text_color=8B949E&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
