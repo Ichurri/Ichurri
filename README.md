@@ -45,8 +45,6 @@ I own projects from scoping and data modeling through testing and deployment. Mo
 
 <p align="center">
   <a href="https://github.com/Ichurri/btc-risk-rl"><img src="./profile/pin-btc-risk-rl.svg" alt="btc-risk-rl" /></a>
-  <a href="https://github.com/Ichurri/uticket"><img src="./profile/pin-uticket.svg" alt="uticket" /></a>
-  <a href="https://github.com/Ichurri/BarFlow"><img src="./profile/pin-BarFlow.svg" alt="BarFlow" /></a>
   <a href="https://github.com/Ichurri/peluditos-ya"><img src="./profile/pin-peluditos-ya.svg" alt="peluditos-ya" /></a>
 </p>
 
@@ -68,7 +66,7 @@ I own projects from scoping and data modeling through testing and deployment. Mo
 
 - Storefront with WhatsApp checkout, plus an admin panel for products, stock, PDF receipts and promoter-attributed discount codes.
 - Orders go through a locked-down Postgres RPC, and the business logic is covered by Vitest tests.
-- Client work, private repository.
+- Client work, private repository. [Visit live site →](https://www.nextgenlabsbo.com)
 
 </details>
 
@@ -88,7 +86,7 @@ I own projects from scoping and data modeling through testing and deployment. Mo
 
 - Seat maps with serializable checkout transactions that prevent double-booking.
 - 15-minute payment holds, QR tickets and an organizer/admin review flow.
-- Deployed on Vercel and Neon. [View repo →](https://github.com/Ichurri/uticket)
+- Deployed on Vercel and Neon. Client work, private repository. [Visit live site →](https://www.xn--ticket-2ya.com)
 
 </details>
 
@@ -97,7 +95,8 @@ I own projects from scoping and data modeling through testing and deployment. Mo
 <br />
 
 - QR table ordering with live order tracking for bar staff and waiters.
-- JWT role-based access across customers, waiters and bar staff. [View repo →](https://github.com/Ichurri/BarFlow)
+- JWT role-based access across customers, waiters and bar staff.
+- Client work, private repository. Live version coming soon.
 
 </details>
 

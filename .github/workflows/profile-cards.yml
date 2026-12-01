@@ -43,18 +43,6 @@ jobs:
       - uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=Ichurri&repo=uticket&bg_color=00000000&title_color=0EA5E9&icon_color=0F766E&text_color=8B949E&hide_border=true
-          path: profile/pin-uticket.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=Ichurri&repo=BarFlow&bg_color=00000000&title_color=0EA5E9&icon_color=0F766E&text_color=8B949E&hide_border=true
-          path: profile/pin-BarFlow.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
           options: username=Ichurri&repo=peluditos-ya&bg_color=00000000&title_color=0EA5E9&icon_color=0F766E&text_color=8B949E&hide_border=true
           path: profile/pin-peluditos-ya.svg
           token: ${{ secrets.GITHUB_TOKEN }}
