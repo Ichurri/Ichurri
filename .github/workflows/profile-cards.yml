@@ -1,0 +1,76 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-cards.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=Ichurri&show_icons=true&include_all_commits=true&bg_color=00000000&title_color=0EA5E9&icon_color=0F766E&text_color=8B949E&hide_border=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=Ichurri&layout=compact&langs_count=6&bg_color=00000000&title_color=0EA5E9&text_color=8B949E&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin cards
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Ichurri&repo=btc-risk-rl&bg_color=00000000&title_color=0EA5E9&icon_color=0F766E&text_color=8B949E&hide_border=true
+          path: profile/pin-btc-risk-rl.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Ichurri&repo=uticket&bg_color=00000000&title_color=0EA5E9&icon_color=0F766E&text_color=8B949E&hide_border=true
+          path: profile/pin-uticket.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Ichurri&repo=BarFlow&bg_color=00000000&title_color=0EA5E9&icon_color=0F766E&text_color=8B949E&hide_border=true
+          path: profile/pin-BarFlow.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Ichurri&repo=peluditos-ya&bg_color=00000000&title_color=0EA5E9&icon_color=0F766E&text_color=8B949E&hide_border=true
+          path: profile/pin-peluditos-ya.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: Ichurri
+          outputs: |
+            profile/snake-dark.svg?palette=github-dark&color_snake=#0EA5E9
+            profile/snake-light.svg?palette=github-light&color_snake=#0F766E
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update profile cards" || exit 0
+          git push

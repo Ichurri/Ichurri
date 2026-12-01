@@ -44,10 +44,10 @@ I own projects from scoping and data modeling through testing and deployment. Mo
 ## 🚀 Featured work
 
 <p align="center">
-  <a href="https://github.com/Ichurri/btc-risk-rl"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ichurri&repo=btc-risk-rl&theme=transparent&title_color=0EA5E9&icon_color=0F766E&hide_border=true" alt="btc-risk-rl" /></a>
-  <a href="https://github.com/Ichurri/uticket"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ichurri&repo=uticket&theme=transparent&title_color=0EA5E9&icon_color=0F766E&hide_border=true" alt="uticket" /></a>
-  <a href="https://github.com/Ichurri/BarFlow"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ichurri&repo=BarFlow&theme=transparent&title_color=0EA5E9&icon_color=0F766E&hide_border=true" alt="BarFlow" /></a>
-  <a href="https://github.com/Ichurri/peluditos-ya"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ichurri&repo=peluditos-ya&theme=transparent&title_color=0EA5E9&icon_color=0F766E&hide_border=true" alt="peluditos-ya" /></a>
+  <a href="https://github.com/Ichurri/btc-risk-rl"><img src="./profile/pin-btc-risk-rl.svg" alt="btc-risk-rl" /></a>
+  <a href="https://github.com/Ichurri/uticket"><img src="./profile/pin-uticket.svg" alt="uticket" /></a>
+  <a href="https://github.com/Ichurri/BarFlow"><img src="./profile/pin-BarFlow.svg" alt="BarFlow" /></a>
+  <a href="https://github.com/Ichurri/peluditos-ya"><img src="./profile/pin-peluditos-ya.svg" alt="peluditos-ya" /></a>
 </p>
 
 <p align="center"><sub>Click any project below to see what I built.</sub></p>
@@ -171,12 +171,16 @@ I own projects from scoping and data modeling through testing and deployment. Mo
 ## 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ichurri&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&title_color=0EA5E9&icon_color=0F766E&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ichurri&layout=compact&langs_count=6&theme=transparent&title_color=0EA5E9&hide_border=true" alt="Top languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ichurri&bg_color=00000000&color=0EA5E9&line=0F766E&point=0EA5E9&area=true&area_color=0EA5E9&hide_border=true" alt="Contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snake-light.svg" />
+    <img src="./profile/snake-dark.svg" alt="Contribution snake eating my GitHub contribution graph" />
+  </picture>
 </p>
 
 ---
