@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://santiagoiturri.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=620&lines=I+build+production+web+apps+end+to+end;TypeScript+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL;4+client+systems+shipped+to+production;Thesis%3A+risk-sensitive+RL+for+Bitcoin+trading;Open+to+remote+roles+worldwide+%F0%9F%8C%8E" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=620&lines=I+build+production+apps+end+to+end;TypeScript+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL;Open+to+remote+roles+worldwide+%F0%9F%8C%8E" alt="Typing intro" />
   </a>
 </p>
 
